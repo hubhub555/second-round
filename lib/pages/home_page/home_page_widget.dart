@@ -38,6 +38,18 @@ class MyApp extends StatelessWidget {
   }
 }
 
+class HomePageWidget extends StatelessWidget {
+  const HomePageWidget({super.key});
+
+  static const String routeName = 'HomePage';
+  static const String routePath = '/';
+
+  @override
+  Widget build(BuildContext context) {
+    return const SpinPage();
+  }
+}
+
 class SpinPage extends StatelessWidget {
   const SpinPage({super.key});
 
